@@ -1,0 +1,17 @@
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+category-encoders
+catboost
+xgboost
+lightgbm
+optuna
+dill
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+flask
+# -e .
